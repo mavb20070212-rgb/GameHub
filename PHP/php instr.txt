@@ -1,0 +1,12 @@
+C:\xampp\php\ext
+
+php_pdo…
+php_pdo...
+pega esos dos en esta ubicación.
+
+
+
+
+
+C:\xampp\php
+reemplaza php.ini, con este

@@ -10,7 +10,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="estilos.css">
   <script src="script.js" defer></script>
 </head>
 <body>
@@ -19,7 +19,7 @@
 
   <main id="main" class="auth">
     <div class="auth__shell">
-      <a class="auth__back" href="index.html">
+      <a class="auth__back" href="índice.html">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
           <path d="M19 12H5M11 18l-6-6 6-6"/>
         </svg>
@@ -42,7 +42,7 @@
           ¿Ya tienes una cuenta? <a href="login.html">Iniciar sesión</a>
         </p>
 
-        <form class="form" data-auth-form data-form="registro" novalidate>
+        <form class="form" action="registrar.php" method="POST">
           <div class="field">
             <label for="registro-nombre">Nombre</label>
             <div class="control">
@@ -60,11 +60,35 @@
           </div>
 
           <div class="field">
+            <label for="registro-apellidos">Apellidos</label>
+            <div class="control">
+              <input
+                id="registro-apellidos"
+                name="apellidos"
+                type="text"
+                placeholder="Coto Soto"
+                required>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="registro-usuario">Usuario</label>
+            <div class="control">
+              <input
+              id="registro-usuario"
+              name="usuario"
+              type="text"
+              placeholder="BY001"
+              required>
+            </div>
+          </div>
+
+          <div class="field">
             <label for="registro-email">Correo electrónico</label>
             <div class="control">
               <input
                 id="registro-email"
-                name="email"
+                name="correo"
                 type="email"
                 inputmode="email"
                 autocomplete="email"
@@ -78,11 +102,38 @@
           </div>
 
           <div class="field">
+            <label for="registro-pais">País de residencia</label>
+            <div class="control">
+              <input
+                id="registro-pais"
+                name="paisResidencia"
+                type="text"
+                placeholder="Costa Rica"
+                required>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="registro-estado">Estado o provincia</label>
+            <div class="control">
+              <input
+                id="registro-estado"
+                name="estado"
+                type="text"
+                placeholder="Cartago"
+                required>
+            </div>
+          </div>
+
+
+
+
+          <div class="field">
             <label for="registro-password">Contraseña</label>
             <div class="control control--password">
               <input
                 id="registro-password"
-                name="password"
+                name="contrasena"
                 type="password"
                 autocomplete="new-password"
                 placeholder="Crea una contraseña"
