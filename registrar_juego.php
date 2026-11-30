@@ -167,11 +167,12 @@ body{
     justify-content:center;
     align-items:center;
     min-height:100vh;
+    min-height:100dvh;
 }
 
 .error-panel{
 
-    width:500px;
+    width:min(500px, calc(100% - 32px));
 
     background:#161623;
 

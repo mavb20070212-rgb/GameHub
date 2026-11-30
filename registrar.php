@@ -57,6 +57,7 @@ body{
     justify-content:center;
     align-items:center;
     min-height:100vh;
+    min-height:100dvh;
 }
 
 .mensaje-exito{
@@ -64,7 +65,7 @@ body{
     border:1px solid #8b7cf6;
     border-radius:12px;
     padding:30px;
-    width:400px;
+    width:min(400px, calc(100% - 32px));
     text-align:center;
 
     box-shadow:

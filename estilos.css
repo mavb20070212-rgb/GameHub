@@ -590,6 +590,10 @@ a:hover {
 /* --- Adaptación ---------------------------------------------------------- */
 
 @media (max-width: 560px) {
+  .field input {
+    font-size: 1rem;
+  }
+
   .hero__actions {
     flex-direction: column;
     width: 100%;
